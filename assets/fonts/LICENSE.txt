@@ -1,0 +1,2 @@
+Inter (c) The Inter Project Authors (https://github.com/rsms/inter), SIL Open Font License 1.1.
+Berkas inter-latin.woff2 diunduh dari Google Fonts (subset latin, bobot variabel 400-700).

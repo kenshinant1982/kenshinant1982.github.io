@@ -1,0 +1,155 @@
+<!doctype html>
+<!--
+  Portofolio pribadi: halaman statis tanpa build step.
+  Teks tidak ditulis di sini; semua ada di assets/js/i18n.js dan dirender oleh assets/js/app.js.
+  Elemen ber-atribut data-i18n="a.b.c" diisi dari objek terjemahan sesuai bahasa terpilih.
+-->
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#0b0f14" />
+
+    <!-- Meta bawaan (Indonesia); app.js menggantinya saat bahasa Inggris dipilih -->
+    <title>Muh. Sinantrya Widyanto — Senior Software Development</title>
+    <meta
+      name="description"
+      content="Portofolio Muh. Sinantrya Widyanto, Senior Software Development dengan pengalaman 20+ tahun: platform agritech untuk klien Australia, tim agen AI, dan sistem ERP."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Muh. Sinantrya Widyanto — Senior Software Development" />
+    <meta
+      property="og:description"
+      content="Membangun dan mengoperasikan tiga platform agritech untuk klien Australia, serta menjalankan tim agen AI yang mengubah kebutuhan bisnis menjadi kode."
+    />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta name="twitter:card" content="summary" />
+
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main" data-i18n="ui.skip">Lewati ke konten utama</a>
+
+    <!-- Header: nama, navigasi, pilihan bahasa -->
+    <header class="header" id="top">
+      <div class="container header__inner">
+        <a class="brand" href="#top" aria-label="Muh. Sinantrya Widyanto">
+          <span class="brand__mark" aria-hidden="true">MS</span>
+          <span class="brand__name">Muh. Sinantrya W.</span>
+        </a>
+
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" id="menu-btn">
+          <span data-i18n="ui.menu">Menu</span>
+        </button>
+
+        <nav class="nav" id="nav" aria-label="Navigasi utama">
+          <a href="#about" data-i18n="nav.about">Tentang</a>
+          <a href="#ai" data-i18n="nav.ai">Tim agen AI</a>
+          <a href="#projects" data-i18n="nav.projects">Proyek</a>
+          <a href="#experience" data-i18n="nav.experience">Pengalaman</a>
+          <a href="#skills" data-i18n="nav.skills">Keahlian</a>
+          <a href="#contact" data-i18n="nav.contact">Kontak</a>
+        </nav>
+
+        <!-- Tombol bahasa: aria-pressed menandai yang aktif -->
+        <div class="lang" role="group" aria-label="Pilih bahasa" id="lang-switch">
+          <button type="button" data-lang="id" aria-pressed="true">ID</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- Hero -->
+      <section class="hero container" id="about" aria-labelledby="hero-name">
+        <p class="eyebrow" data-i18n="hero.eyebrow">Portofolio</p>
+        <h1 id="hero-name" data-i18n="hero.name">Muh. Sinantrya Widyanto</h1>
+        <p class="hero__role" data-i18n="hero.role">Senior Software Development</p>
+        <p class="hero__summary" data-i18n="hero.summary"></p>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#projects" data-i18n="hero.ctaProjects">Lihat proyek</a>
+          <!-- href mailto diisi app.js dari potongan (tidak ada alamat di HTML) -->
+          <a class="btn btn--ghost" href="#contact" data-mail data-i18n="hero.ctaContact">Hubungi</a>
+          <div class="cv-menu">
+            <button class="btn btn--ghost" type="button" id="cv-btn" aria-expanded="false" aria-controls="cv-list">
+              <span data-i18n="hero.ctaCv">Unduh CV</span>
+              <svg class="chev" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <ul class="cv-list" id="cv-list" hidden>
+              <li><a data-cv="id" href="#" download data-i18n="hero.cvId">CV Bahasa Indonesia (PDF)</a></li>
+              <li><a data-cv="en" href="#" download data-i18n="hero.cvEn">CV Bahasa Inggris (PDF)</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Angka singkat: diisi app.js dari data -->
+        <ul class="stats" id="stats"></ul>
+      </section>
+
+      <noscript><p class="container" data-noscript>Situs ini membutuhkan JavaScript untuk menampilkan konten.</p></noscript>
+
+      <!-- Tim agen AI -->
+      <section class="section container" id="ai" aria-labelledby="ai-title">
+        <h2 id="ai-title" data-i18n="ai.title">Tim agen AI</h2>
+        <p class="section__intro" data-i18n="ai.intro"></p>
+        <ol class="flow" id="flow"></ol>
+        <ul class="points" id="points"></ul>
+      </section>
+
+      <!-- Proyek unggulan -->
+      <section class="section container" id="projects" aria-labelledby="projects-title">
+        <h2 id="projects-title" data-i18n="featured.title">Proyek unggulan</h2>
+        <p class="section__intro" data-i18n="featured.intro"></p>
+        <div class="grid grid--featured" id="featured"></div>
+
+        <h3 class="subtitle" id="clients-title" data-i18n="clients.title">Proyek klien</h3>
+        <p class="section__intro" data-i18n="clients.intro"></p>
+        <div class="grid grid--clients" id="clients"></div>
+      </section>
+
+      <!-- Pengalaman -->
+      <section class="section container" id="experience" aria-labelledby="experience-title">
+        <h2 id="experience-title" data-i18n="experience.title">Pengalaman kerja</h2>
+        <p class="section__intro" data-i18n="experience.intro"></p>
+        <ol class="timeline" id="timeline"></ol>
+      </section>
+
+      <!-- Keahlian -->
+      <section class="section container" id="skills" aria-labelledby="skills-title">
+        <h2 id="skills-title" data-i18n="skills.title">Keahlian</h2>
+        <div class="skills" id="skill-groups"></div>
+      </section>
+
+      <!-- Pendidikan, pelatihan, bahasa -->
+      <section class="section container" id="education" aria-labelledby="edu-title">
+        <h2 id="edu-title" data-i18n="education.title">Pendidikan dan pelatihan</h2>
+        <div class="edu" id="edu"></div>
+      </section>
+
+      <!-- Kontak: hanya email -->
+      <section class="section container" id="contact" aria-labelledby="contact-title">
+        <div class="contact-card">
+          <h2 id="contact-title" data-i18n="contact.title">Kontak</h2>
+          <p data-i18n="contact.intro"></p>
+          <a class="btn btn--primary" href="#contact" data-mail data-i18n="contact.button">Kirim email</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <span>&copy; <span id="year"></span> Muh. Sinantrya Widyanto</span>
+        <span data-i18n="ui.footer">Dibuat dengan HTML, CSS, dan JavaScript biasa.</span>
+      </div>
+    </footer>
+
+    <!-- Skrip klasik (bukan module) agar bisa dibuka langsung lewat file:// -->
+    <script src="assets/js/i18n.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
