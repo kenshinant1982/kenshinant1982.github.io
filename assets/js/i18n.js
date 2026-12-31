@@ -118,7 +118,7 @@ window.I18N = {
         'Portofolio Muh. Sinantrya Widyanto, Senior Software Development dengan pengalaman 20+ tahun: platform agritech untuk klien Australia, tim agen AI, dan sistem ERP.',
       ogTitle: 'Muh. Sinantrya Widyanto — Senior Software Development',
       ogDescription:
-        'Membangun dan mengoperasikan tiga platform agritech untuk klien Australia, serta menjalankan tim agen AI yang mengubah kebutuhan bisnis menjadi kode.',
+        'Pernah membangun dan mengoperasikan tiga platform agritech untuk klien Australia, dan menjalankan tim agen AI yang mengubah kebutuhan bisnis menjadi kode.',
       ogLocale: 'id_ID',
     },
     ui: {
@@ -145,7 +145,7 @@ window.I18N = {
       name: 'Muh. Sinantrya Widyanto',
       role: 'Senior Software Development',
       summary:
-        'Membangun dan mengoperasikan tiga platform agritech untuk klien Australia, serta menjalankan tim agen AI yang mengubah kebutuhan bisnis menjadi kode.',
+        'Pernah membangun dan mengoperasikan tiga platform agritech untuk klien Australia, dan menjalankan tim agen AI yang mengubah kebutuhan bisnis menjadi kode.',
       ctaProjects: 'Lihat proyek',
       ctaContact: 'Hubungi',
       ctaCv: 'Unduh CV',
@@ -189,7 +189,7 @@ window.I18N = {
     },
     featured: {
       title: 'Proyek unggulan',
-      intro: 'Sistem yang saya kembangkan dan pelihara, dari platform agritech sampai migrasi ERP.',
+      intro: 'Sistem yang pernah saya kembangkan dan pelihara, dari platform agritech sampai migrasi ERP.',
       items: {
         grapeweb: {
           title: 'GrapeWeb',
@@ -255,7 +255,7 @@ window.I18N = {
           role: 'Senior Software Development',
           org: 'PT Strategi Digital Agro, Surabaya',
           note: 'remote untuk Digital Agri, Australia',
-          period: '2023 – Sekarang',
+          period: '2023 – 2026',
           bullets: [
             'Menjalankan tim agen AI di Orca dan Claude Code, dengan persetujuan brief dan review sebelum commit.',
             'Mengembangkan dan memelihara platform GrapeWeb dan FodderSafe (Laravel, Node.js, TypeScript).',
@@ -397,7 +397,7 @@ window.I18N = {
         'Portfolio of Muh. Sinantrya Widyanto, Senior Software Developer with 20+ years of experience: agritech platforms for Australian clients, an AI agent team, and ERP systems.',
       ogTitle: 'Muh. Sinantrya Widyanto — Senior Software Developer',
       ogDescription:
-        'Builds and runs three agritech platforms for Australian clients, and runs a team of AI agents that turns business requirements into code.',
+        'Built and ran three agritech platforms for Australian clients, and runs a team of AI agents that turns business requirements into code.',
       ogLocale: 'en_US',
     },
     ui: {
@@ -424,7 +424,7 @@ window.I18N = {
       name: 'Muh. Sinantrya Widyanto',
       role: 'Senior Software Developer',
       summary:
-        'I build and run three agritech platforms for Australian clients, and lead a team of AI agents that turns business requirements into code.',
+        'I built and ran three agritech platforms for Australian clients, and lead a team of AI agents that turns business requirements into code.',
       ctaProjects: 'View projects',
       ctaContact: 'Get in touch',
       ctaCv: 'Download CV',
@@ -468,7 +468,7 @@ window.I18N = {
     },
     featured: {
       title: 'Featured projects',
-      intro: 'Systems I develop and maintain, from agritech platforms to an ERP migration.',
+      intro: 'Systems I developed and maintained, from agritech platforms to an ERP migration.',
       items: {
         grapeweb: {
           title: 'GrapeWeb',
@@ -534,13 +534,13 @@ window.I18N = {
           role: 'Senior Software Developer',
           org: 'PT Strategi Digital Agro, Surabaya',
           note: 'remote for Digital Agri, Australia',
-          period: '2023 – Now',
+          period: '2023 – 2026',
           bullets: [
             'Run a team of AI agents on Orca and Claude Code, with brief approval and review before every commit.',
-            'Develop and maintain the GrapeWeb and FodderSafe platforms (Laravel, Node.js, TypeScript).',
+            'Developed and maintained the GrapeWeb and FodderSafe platforms (Laravel, Node.js, TypeScript).',
             'Built backend APIs with Laravel, MongoDB and MySQL, and the internal administration system (Laravel, Tailwind CSS, MySQL).',
             'Integrated Twilio for SMS and WhatsApp, and SendGrid for email.',
-            'Run Google Cloud (IAM, VMs, Cloud Run, Cloud SQL, Cloud Build, CI/CD); code quality with PHPStan, releases with Git Flow.',
+            'Ran Google Cloud (IAM, VMs, Cloud Run, Cloud SQL, Cloud Build, CI/CD); code quality with PHPStan, releases with Git Flow.',
           ],
         },
         eduplus: {
